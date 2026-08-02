@@ -24,3 +24,7 @@ A IA não substituiu a autoria nem as decisões do projeto. A proposta, as escol
 ## Privacidade
 
 O formulário apenas monta uma mensagem no dispositivo do visitante e abre o WhatsApp. Nenhuma informação é enviada para um servidor deste site ou armazenada em banco de dados.
+
+## Créditos de imagem
+
+A imagem atualmente usada na página é ilustrativa, de Lena Silantyeva via Pexels, e deve ser substituída pelas fotografias reais dos produtos antes da divulgação comercial definitiva.

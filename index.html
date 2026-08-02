@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f1e8" />
+    <meta name="description" content="Tapetes artesanais feitos à mão e sob encomenda. Escolha cores e tamanhos e converse pelo WhatsApp." />
+    <title>Ateliê Dona Lete | Tapetes feitos à mão</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;1,6..72,500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+    <header class="site-header">
+      <div class="header-inner wrap">
+        <a class="brand" href="#inicio" aria-label="Ateliê Dona Lete, início">
+          <span class="brand-mark" aria-hidden="true">DL</span>
+          <span>Ateliê Dona Lete</span>
+        </a>
+        <nav aria-label="Navegação principal">
+          <a href="#tapetes">Tapetes</a><a href="#como-comprar">Como comprar</a><a href="#sobre">Sobre</a>
+        </nav>
+        <a class="button button-small js-whatsapp" href="#contato">Falar no WhatsApp</a>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section class="hero" id="inicio">
+        <div class="hero-inner wrap">
+          <div class="hero-copy reveal">
+            <p class="kicker">Crochê feito com calma e cuidado</p>
+            <h1>Tapetes que deixam a casa mais <em>acolhedora.</em></h1>
+            <p class="lead">Peças artesanais feitas sob encomenda. Você conversa diretamente com a artesã para escolher cor, tamanho e modelo.</p>
+            <div class="hero-actions">
+              <a class="button" href="#tapetes">Ver os tapetes</a>
+              <a class="text-link js-whatsapp" href="#contato">Pedir pelo WhatsApp <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="reassurance">Atendimento simples, sem cadastro e sem pagamento pelo site.</p>
+          </div>
+          <figure class="hero-photo reveal">
+            <img src="assets/tapetes.jpg" alt="Tapetes artesanais de crochê produzidos pelo Ateliê Dona Lete" width="1200" height="900" />
+            <figcaption>Feitos à mão, um ponto de cada vez.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section wrap" id="tapetes">
+        <div class="section-heading reveal">
+          <p class="kicker">Tapetes artesanais</p>
+          <h2>Um cuidado especial para cada cantinho</h2>
+          <p>Os modelos disponíveis, medidas, cores, valores e prazos são confirmados diretamente pelo WhatsApp. Assim você recebe informações corretas antes de encomendar.</p>
+        </div>
+        <div class="showcase reveal">
+          <img src="assets/tapetes.jpg" alt="Detalhes de tapetes de crochê em diferentes cores" loading="lazy" width="1200" height="900" />
+          <div class="showcase-copy">
+            <p class="note">Sob encomenda</p>
+            <h3>Escolha do seu jeito</h3>
+            <ul class="feature-list">
+              <li><span aria-hidden="true">01</span><div><strong>Modelo</strong><p>Veja as opções disponíveis na conversa.</p></div></li>
+              <li><span aria-hidden="true">02</span><div><strong>Cor e tamanho</strong><p>Conte como é o espaço onde o tapete será usado.</p></div></li>
+              <li><span aria-hidden="true">03</span><div><strong>Valor e prazo</strong><p>Receba a confirmação antes de decidir.</p></div></li>
+            </ul>
+            <a class="button js-whatsapp" href="#contato">Ver modelos no WhatsApp</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="steps" id="como-comprar">
+        <div class="wrap">
+          <div class="section-heading reveal"><p class="kicker">Como comprar</p><h2>É fácil fazer sua encomenda</h2></div>
+          <ol class="steps-grid">
+            <li class="reveal"><span>1</span><h3>Conte o que procura</h3><p>Envie seu nome e, se souber, o tamanho e a cor desejados.</p></li>
+            <li class="reveal"><span>2</span><h3>Confirme os detalhes</h3><p>Confira o modelo, o valor e o prazo informados na conversa.</p></li>
+            <li class="reveal"><span>3</span><h3>Combine a entrega</h3><p>A forma de entrega ou retirada é combinada diretamente com você.</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="order section wrap" id="contato">
+        <div class="order-copy reveal">
+          <p class="kicker">Mensagem pronta</p><h2>Conte como você imagina seu tapete</h2>
+          <p>Preencha apenas o que souber. Ao tocar no botão, o WhatsApp abrirá com a mensagem pronta. Nenhuma informação fica salva neste site.</p>
+        </div>
+        <form class="order-form reveal" id="order-form">
+          <label>Seu nome <span>(opcional)</span><input name="nome" autocomplete="name" placeholder="Ex.: Maria" /></label>
+          <div class="field-row">
+            <label>Tamanho aproximado <span>(opcional)</span><input name="tamanho" placeholder="Ex.: 1,20 m × 80 cm" /></label>
+            <label>Cor desejada <span>(opcional)</span><input name="cor" placeholder="Ex.: bege e marrom" /></label>
+          </div>
+          <label>Observação <span>(opcional)</span><textarea name="observacao" rows="4" placeholder="Conte onde pretende usar o tapete ou qual modelo procura"></textarea></label>
+          <button class="button" type="submit">Abrir conversa no WhatsApp</button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </section>
+
+      <section class="about" id="sobre">
+        <div class="about-inner wrap reveal">
+          <p class="kicker">Sobre o ateliê</p>
+          <blockquote>“Cada peça é feita com atenção aos detalhes e respeito ao tempo do trabalho artesanal.”</blockquote>
+          <p>O Ateliê Dona Lete produz tapetes de crochê sob encomenda. O atendimento é direto e próximo para que cada escolha fique clara antes do início do trabalho.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-inner wrap"><div><strong>Ateliê Dona Lete</strong><p>Tapetes artesanais feitos à mão.</p></div><a class="button button-light js-whatsapp" href="#contato">Conversar no WhatsApp</a></div>
+      <div class="footer-bottom wrap"><span>© <span id="year"></span> Ateliê Dona Lete</span><span>Site criado com cuidado e tecnologia.</span></div>
+    </footer>
+    <a class="mobile-whatsapp js-whatsapp" href="#contato" aria-label="Falar no WhatsApp">Falar no WhatsApp</a>
+    <script src="script.js"></script>
+  </body>
+</html>

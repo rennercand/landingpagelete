@@ -1,26 +1,26 @@
-# AteliÃª Dona Lete â€” Tapetes artesanais
+# Ateliê Dona Lete — Tapetes artesanais
 
-Landing page para apresentar tapetes artesanais e facilitar encomendas pelo WhatsApp. O site Ã© estÃ¡tico, nÃ£o possui banco de dados e nÃ£o armazena dados de visitantes.
+Landing page para apresentar tapetes artesanais e facilitar encomendas pelo WhatsApp. O site é estático, não possui banco de dados e não armazena dados de visitantes.
 
-## ConfiguraÃ§Ã£o
+## Configuração
 
-Antes de publicar, abra `script.js` e preencha `WHATSAPP_NUMBER` somente com o cÃ³digo do paÃ­s, DDD e nÃºmero. Exemplo: `5511999999999`.
+Antes de publicar, abra `script.js` e preencha `WHATSAPP_NUMBER` somente com o código do país, DDD e número. Exemplo: `5511999999999`.
 
-Para testar localmente, abra `index.html` ou use um servidor estÃ¡tico.
+Para testar localmente, abra `index.html` ou use um servidor estático.
 
 ## Tecnologias
 
-- HTML semÃ¢ntico
+- HTML semântico
 - CSS responsivo
-- JavaScript sem dependÃªncias
-- CompatÃ­vel com hospedagem estÃ¡tica na Vercel
+- JavaScript sem dependências
+- Compatível com hospedagem estática na Vercel
 
-## TransparÃªncia sobre uso de IA
+## Transparência sobre uso de IA
 
-Este projeto foi idealizado, direcionado e revisado por Renner Bezerra. Ferramentas de inteligÃªncia artificial foram utilizadas como apoio em partes do desenvolvimento â€” especialmente para pesquisa, sugestÃµes de interface, acessibilidade e organizaÃ§Ã£o tÃ©cnica â€” em pontos nos quais conhecimentos complementares eram necessÃ¡rios.
+Este projeto foi idealizado, direcionado e revisado por Renner Bezerra. Ferramentas de inteligência artificial foram utilizadas como apoio em partes do desenvolvimento — especialmente para pesquisa, sugestões de interface, acessibilidade e organização técnica — em pontos nos quais conhecimentos complementares eram necessários.
 
-A IA nÃ£o substituiu a autoria nem as decisÃµes do projeto. A proposta, as escolhas de produto, a identidade, os critÃ©rios adotados e a validaÃ§Ã£o final foram conduzidos com conhecimento e participaÃ§Ã£o humana. O resultado representa um trabalho feito por Renner com auxÃ­lio de IA, e nÃ£o um produto criado de forma totalmente automÃ¡tica.
+A IA não substituiu a autoria nem as decisões do projeto. A proposta, as escolhas de produto, a identidade, os critérios adotados e a validação final foram conduzidos com conhecimento e participação humana. O resultado representa um trabalho feito por Renner com auxílio de IA, e não um produto criado de forma totalmente automática.
 
 ## Privacidade
 
-O formulÃ¡rio apenas monta uma mensagem no dispositivo do visitante e abre o WhatsApp. Nenhuma informaÃ§Ã£o Ã© enviada para um servidor deste site ou armazenada em banco de dados.
+O formulário apenas monta uma mensagem no dispositivo do visitante e abre o WhatsApp. Nenhuma informação é enviada para um servidor deste site ou armazenada em banco de dados.

@@ -2,7 +2,7 @@
 const WHATSAPP_NUMBER = "";
 const INSTAGRAM_URL = "";
 
-const defaultMessage = "Olá, Dona Lete! Vim pelo site e gostaria de conhecer os modelos de tapetes disponíveis.";
+const defaultMessage = "Olá, Dona Lete! Vim pelo site e gostaria de conhecer as bolsas e os tapetes disponíveis.";
 
 function whatsappUrl(message = defaultMessage) {
   if (!WHATSAPP_NUMBER) return "#contato";
@@ -10,7 +10,7 @@ function whatsappUrl(message = defaultMessage) {
 }
 
 document.querySelectorAll(".js-whatsapp").forEach((link) => {
-  link.href = whatsappUrl();
+  link.href = whatsappUrl(link.dataset.message || defaultMessage);
   if (WHATSAPP_NUMBER) {
     link.target = "_blank";
     link.rel = "noopener noreferrer";

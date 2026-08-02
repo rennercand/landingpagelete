@@ -1,6 +1,6 @@
-# Ateliê Dona Lete — Tapetes artesanais
+# Ateliê Dona Lete — Bolsas e tapetes artesanais
 
-Landing page para apresentar tapetes artesanais e facilitar encomendas pelo WhatsApp. O site é estático, não possui banco de dados e não armazena dados de visitantes.
+Landing page para apresentar bolsas e tapetes artesanais e facilitar encomendas pelo WhatsApp. O site é estático, não possui banco de dados e não armazena dados de visitantes.
 
 ## Configuração
 
@@ -25,6 +25,6 @@ A IA não substituiu a autoria nem as decisões do projeto. A proposta, as escol
 
 O formulário apenas monta uma mensagem no dispositivo do visitante e abre o WhatsApp. Nenhuma informação é enviada para um servidor deste site ou armazenada em banco de dados.
 
-## Imagem ilustrativa
+## Fotografias
 
-A imagem atualmente usada na página possui licença para uso gratuito sem atribuição obrigatória. Ela deve ser substituída pelas fotografias reais dos produtos antes da divulgação comercial definitiva.
+As bolsas são apresentadas com fotografias reais das peças produzidas. A imagem de tapete atualmente usada na página possui licença para uso gratuito sem atribuição obrigatória e será substituída pelas fotografias reais dos tapetes.

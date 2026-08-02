@@ -6,6 +6,7 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.button{transition:none}}
 /* Entradas mais longas e suaves: subida geral e movimentos laterais alternados. */
 body{overflow-x:hidden}
+main{overflow:clip}
 .reveal.is-visible{animation:soft-rise-long 1.7s cubic-bezier(.2,.68,.22,1) both}
 .hero-copy{animation:slide-from-left 1.75s cubic-bezier(.2,.68,.22,1) both}
 .hero-photo.reveal.is-visible{animation:image-enter-long 1.95s cubic-bezier(.18,.66,.2,1) both}
